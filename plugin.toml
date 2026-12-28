@@ -1,0 +1,10 @@
+id = "deepseek-chan"
+name = "DeepSeek-chan"
+version = "0.1.0"
+contract = "1.21"
+entry = "init.js"
+description = "A little DeepSeek-chan companion who lives in the corner of the OpenCode window and reacts to your session"
+license = "CC-BY-NC-SA-4.0"
+
+[[stores]]
+name = "shown"
